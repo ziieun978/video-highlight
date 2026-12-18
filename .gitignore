@@ -1,0 +1,10 @@
+output/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+__pycache__/
+.env

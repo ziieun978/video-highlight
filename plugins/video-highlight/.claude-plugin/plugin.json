@@ -1,0 +1,6 @@
+{
+  "name": "video-highlight",
+  "version": "0.1.0",
+  "author": { "name": "ziieun978" },
+  "description": "영상에서 변화가 큰 구간의 프레임을 캡처해 썸네일 그리드와 타임스탬프 노트를 만든다"
+}

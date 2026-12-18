@@ -1,0 +1,12 @@
+{
+  "name": "video-highlight",
+  "description": "로컬 영상에서 변화가 큰 구간을 찾아 썸네일 그리드와 타임스탬프 노트를 만드는 플러그인",
+  "owner": { "name": "ziieun978" },
+  "plugins": [
+    {
+      "name": "video-highlight",
+      "source": "./plugins/video-highlight",
+      "description": "영상 하이라이트 추출 (프레임 변화량 감지 → 썸네일 그리드 + 타임스탬프 노트)"
+    }
+  ]
+}
