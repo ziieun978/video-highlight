@@ -35,6 +35,10 @@ python plugins/video-highlight/scripts/highlight.py video.mp4 --out output
 
 결과: `frame_XX_<초>s.jpg`(이벤트별 대표 프레임), `grid.jpg`, `notes.md`.
 
+## 카카오톡 나와의 채팅 연동 (선택)
+
+PlayMCP의 `KakaotalkChat-MemoChat` 도구가 연결돼 있으면, 분석이 끝난 뒤 Claude가 "나와의 채팅으로 요약을 보낼까요?"라고 묻습니다. 승인했을 때만 시각과 장면 요약을 텍스트로 보냅니다(이미지 전송은 지원하지 않습니다). 이벤트가 없으면 묻지 않습니다. 전송은 취소할 수 없으니 영상에 얼굴·번호판이 있으면 내용을 확인한 뒤 승인하세요.
+
 ## 동작 방식
 
 1. `step` 프레임마다 흑백 + 블러 처리한 뒤 직전 샘플과의 평균 밝기 차이를 계산합니다.
